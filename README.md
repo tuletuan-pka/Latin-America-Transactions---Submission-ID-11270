@@ -63,16 +63,4 @@ The proposed antenna achieves dual-band, pattern-diverse operation in a single-l
 - **CST Studio Suite** to open and inspect `Square patch.cst` and `Square patch + Edged Slots + Vias.cst`.
 - Any CSV-compatible tool (Python/pandas, MATLAB, OriginPro, or Excel) to plot the `.csv` datasets.
 
-## Citation
 
-If you find these simulation files or datasets useful in your research, please cite the accompanying manuscript:
-
-```bibtex
-@article{TranHuy2026DualPattern,
-  author  = {Tran-Huy, Dat and Dao-Duc, Tan and Tran-Huy, Hung and Kumar, Arvind and Nguyen, Truong Khang},
-  title   = {Single-Layer Dual-Band Dual-Pattern Patch Antenna with Mode-Selective Tuning and Flexible Frequency Ratio},
-  journal = {IEEE Latin America Transactions},
-  year    = {2026},
-  note    = {Manuscript under review}
-}
-```
